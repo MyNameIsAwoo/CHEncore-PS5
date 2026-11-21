@@ -1,0 +1,72 @@
+name: Controller compatibility report
+description: Add a new controller result or update an existing controller entry.
+title: "[Controller] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        First search [the compatibility list](https://github.com/MyNameIsAwoo/CHEncore-PS5/blob/main/docs/CONTROLLER_COMPATIBILITY.md).
+        If this exact model and setup already appears, say so below and include the new result so we can update that entry instead of duplicating it.
+  - type: input
+    id: controller
+    attributes:
+      label: Controller and adapter model
+      description: Include manufacturer, exact model, adapter, and firmware if known.
+      placeholder: Wii Les Paul + RetroCultMods Revival Kit
+    validations:
+      required: true
+  - type: input
+    id: mode
+    attributes:
+      label: Controller/output mode
+      description: For example PS5, PS4, PS3 GH, Santroller GH/RB, or XInput.
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection
+      options:
+        - USB wired
+        - Bluetooth
+        - Wireless USB receiver
+        - USB adapter
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Working
+        - Partially working
+        - Not working
+        - Not tested yet
+    validations:
+      required: true
+  - type: textarea
+    id: existing_entry
+    attributes:
+      label: Existing list entry
+      description: Link the matching row if one exists, or write “searched; no matching model/setup found.”
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: Test details
+      description: PS5 model, firmware, Encore version, installation/launcher, selected instrument, and which controls worked (Start, each fret/pad, strum, cymbals, reconnect).
+      placeholder: |
+        PS5 model/firmware:
+        Encore version:
+        Wired/wireless setup:
+        Instrument selected:
+        Controls tested and result:
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or other evidence
+      description: Attach encore-test.log when available. Do not attach songs, firmware dumps, credentials, or keys.

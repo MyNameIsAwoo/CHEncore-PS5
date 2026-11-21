@@ -42,6 +42,10 @@ I wish I could supply a fully built game, but have been asked not to include any
 - USB MIDI drums with **experimental/intermittent support**; keep a DualSense for menus and pause.
 - Verified updates with persistent user resources and startup recovery.
 
+## Controller compatibility
+
+See the [controller compatibility list](docs/CONTROLLER_COMPATIBILITY.md) for hardware confirmed in testing, community reports, profiles included in the code, and known failures. Please search the list before submitting a controller; update an existing model entry when adding another test instead of creating a duplicate.
+
 ## Updating
 
 **Already installed and your assets are working? Use the normal in-game update; you do not need to rebuild.** Existing installations keep their imported resources through the runtime update. Older clients can first receive the v1.5.0 migration from the retired repository address; future checks then use this repository. For a fresh install, use the desktop builder above. The `_update.encore` download is for the in-game updater, not a standalone installer. Original PC assets are never downloaded by the updater.

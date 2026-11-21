@@ -5,6 +5,10 @@ commit `a7b5ca304969717a6486fa21f1a42fb044d1150f` and PlasticBand-Unity commit
 `14a30ec79c2d41a617ff146985a1c9a082ed9ba1`. The latter's MIT notice accompanies
 the catalog. `assets/controller_profiles/catalog.json` records individual sources.
 
+For end-user hardware status and a way to submit new results, see the
+[controller compatibility list](CONTROLLER_COMPATIBILITY.md). This file records
+implementation details; a profile is not by itself proof of a physical test.
+
 The catalog includes both PDP Riffmaster modes (`0e6f:024a` PS4 and
 `0e6f:0249` PS5), Mad Catz/PDP Rock Band 4 guitars and drums, CRKD PS4/PS5
 Gibson SG modes, PS3/Wii Rock Band receivers, GH World Tour PC guitar and PS3
